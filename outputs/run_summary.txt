@@ -1,0 +1,28 @@
+Churn Prediction Project Results
+========================================
+Dataset rows: 10000
+Train rows: 8000
+Test rows: 2000
+
+Model: Gradient Boosting
+Accuracy: 0.8690
+Precision: 0.7821
+Recall: 0.4939
+F1: 0.6054
+ROC-AUC: 0.8702
+----------------------------------------
+Model: Random Forest
+Accuracy: 0.8605
+Precision: 0.7712
+Recall: 0.4472
+F1: 0.5661
+ROC-AUC: 0.8535
+----------------------------------------
+Model: Logistic Regression
+Accuracy: 0.8080
+Precision: 0.5891
+Recall: 0.1867
+F1: 0.2836
+ROC-AUC: 0.7748
+----------------------------------------
+Best model by ROC-AUC: Gradient Boosting

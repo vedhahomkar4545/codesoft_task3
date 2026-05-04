@@ -1,0 +1,5 @@
+{
+  "Logistic Regression": "              precision    recall  f1-score   support\n\n           0     0.8231    0.9667    0.8891      1593\n           1     0.5891    0.1867    0.2836       407\n\n    accuracy                         0.8080      2000\n   macro avg     0.7061    0.5767    0.5864      2000\nweighted avg     0.7755    0.8080    0.7659      2000\n",
+  "Random Forest": "              precision    recall  f1-score   support\n\n           0     0.8724    0.9661    0.9169      1593\n           1     0.7712    0.4472    0.5661       407\n\n    accuracy                         0.8605      2000\n   macro avg     0.8218    0.7066    0.7415      2000\nweighted avg     0.8518    0.8605    0.8455      2000\n",
+  "Gradient Boosting": "              precision    recall  f1-score   support\n\n           0     0.8818    0.9648    0.9215      1593\n           1     0.7821    0.4939    0.6054       407\n\n    accuracy                         0.8690      2000\n   macro avg     0.8320    0.7294    0.7634      2000\nweighted avg     0.8615    0.8690    0.8571      2000\n"
+}
